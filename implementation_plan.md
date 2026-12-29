@@ -61,4 +61,5 @@ CREATE INDEX IF NOT EXISTS idx_zalo_sessions_is_active ON public.zalo_sessions(i
    * **Environment Variables**:
      * `SUPABASE_URL` = `https://<project-id>.supabase.co`
      * `SUPABASE_KEY` = `<your-supabase-key>`
+     * `SUPABASE_SCHEMA` = `ss` (schema chứa bảng `zalo_sessions`, `zalo_messages`; phải được bật trong Supabase Dashboard -> Project Settings -> API -> Exposed schemas)
 3. Tạo HTTP Monitor trên **UptimeRobot.com** trỏ tới `https://<render-app>.onrender.com/health` (5 phút/lần) để giữ server không bao giờ bị ngủ.
